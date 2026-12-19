@@ -25,9 +25,9 @@
   "del": 6408
  },
  "morogoderrick-cmd/nexus-backend": {
-  "commits": 7,
-  "add": 4407,
-  "del": 3
+  "commits": 13,
+  "add": 4410,
+  "del": 6
  },
  "morogoderrick-cmd/nexus-store": {
   "commits": 41,
